@@ -1,7 +1,8 @@
 from src.model.configs.connection import DbConnectionHandler
 from src.model.entities.subscribers import Subscribers
+from .interfaces.subscriber_repository import SubscriberRepositoryInterface
 
-class SubscriberRepository:
+class SubscriberRepository(SubscriberRepositoryInterface):
     def insert(self, subscriber_info: dict) -> None:
         with DbConnectionHandler() as db:
             try:

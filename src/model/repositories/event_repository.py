@@ -1,7 +1,8 @@
 from src.model.configs.connection import DbConnectionHandler
 from src.model.entities.events import Events
+from .interfaces.event_repository import EventRepositoryInterface
 
-class EventRepository:
+class EventRepository(EventRepositoryInterface):
     def insert(self, event_name: str) -> None:
         with DbConnectionHandler() as db:
             try:
