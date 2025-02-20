@@ -6,3 +6,16 @@ Content-Type: application/json
         "name": "EventoRocket"
     }
 }
+
+###
+
+POST http://127.0.0.1:3000/subscribers HTTP/2.0
+Content-Type: application/json
+
+{
+    "data": {
+        "name": "Talbas",
+        "email": "talbas@email.com",
+        "event_id": 2
+    }
+}
