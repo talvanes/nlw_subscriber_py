@@ -20,3 +20,23 @@ Content-Type: application/json
         "link": "event-2-3-8809425"
     }
 }
+
+###
+
+http://127.0.0.1:3000/subscribers/link/event-2-3-8809425/event/2
+
+###
+
+http://127.0.0.1:3000/subscribers/ranking/event/2
+
+###
+
+POST http://127.0.0.1:3000/event-links HTTP/2.0
+Content-Type: application/json
+
+{
+    "data": {
+        "event_id": 2,
+        "subscriber_id": 1
+    }
+}

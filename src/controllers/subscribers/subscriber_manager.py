@@ -20,10 +20,7 @@ class SubscriberManager:
         return self.__format_event_rankings(event_rankings)
 
     def __format_subscribers_by_link(self, subscribers: list[Subscribers]) -> HttpResponse:
-        formatted_subscribers = [{
-            "name": subscriber.name,
-            "email": subscriber.email
-        } for subscriber in subscribers];
+        formatted_subscribers = [{ "name": subscriber.name, "email": subscriber.email } for subscriber in subscribers];
 
         return HttpResponse(
             body={
@@ -32,14 +29,12 @@ class SubscriberManager:
                     "count": len(formatted_subscribers),
                     "attributes": formatted_subscribers
                 }
-            }
+            },
+            status_code=200
         )
 
     def __format_event_rankings(self, event_rankings: list) -> HttpResponse:
-        formatted_rankings = [{
-            "link": place.link,
-            "total": place.total
-        } for place in event_rankings];
+        formatted_rankings = [{ "link": place.link, "total": place.total } for place in event_rankings];
 
         return HttpResponse(
             body={
@@ -48,5 +43,6 @@ class SubscriberManager:
                     "count": len(formatted_rankings),
                     "attributes": formatted_rankings
                 }
-            }
+            },
+            status_code=200
         )

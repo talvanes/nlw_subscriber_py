@@ -33,14 +33,14 @@ class SubscriberRepository(SubscriberRepositoryInterface):
                 )
             return data
 
-    def display_subscribers_by_link(self, link: str, event_id: int) -> list[EventLink]:
+    def display_subscribers_by_link(self, link: str, event_id: int) -> list[Subscribers]:
         with DbConnectionHandler() as db:
             data = (
                 db.session
-                .query(EventLink)
+                .query(Subscribers)
                 .filter(
-                    EventLink.link == link,
-                    EventLink.event_id == event_id
+                    Subscribers.link == link,
+                    Subscribers.event_id == event_id
                 )
                 .all()
             )
