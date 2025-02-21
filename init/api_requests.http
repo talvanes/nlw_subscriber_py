@@ -14,8 +14,9 @@ Content-Type: application/json
 
 {
     "data": {
-        "name": "Talbas",
-        "email": "talbas@email.com",
-        "event_id": 2
+        "name": "Rafapal",
+        "email": "rafapal@email.com",
+        "event_id": 2,
+        "link": "event-2-3-8809425"
     }
 }

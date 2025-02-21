@@ -21,3 +21,13 @@ def test_display_subscriber():
 
     resp = subscriber_repo.display_subscriber(email, event_id)
     print(resp.name)
+
+@pytest.mark.skip("Get subscribers by event")
+def test_get_ranking():
+    subscriber_repo = SubscriberRepository()
+
+    event_id = 2
+    resp = subscriber_repo.get_ranking(event_id)
+
+    for el in resp:
+        print(f"Link: {el.link}, {el.total} subscribers")

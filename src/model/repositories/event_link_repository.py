@@ -35,3 +35,4 @@ class EventLinkRepository(EventLinkRepositoryInterface):
                 .one_or_none()
             )
             return data
+
