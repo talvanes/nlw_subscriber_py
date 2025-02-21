@@ -8,4 +8,4 @@ class Subscribers(Base):
     name=Column(String, nullable=False)
     email=Column(String, nullable=False)
     link=Column(String)
-    event_id= Column(Integer, ForeignKey("events.id"))
+    event_id=Column(Integer, ForeignKey("events.id"))
